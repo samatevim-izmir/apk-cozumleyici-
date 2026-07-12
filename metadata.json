@@ -1,0 +1,6 @@
+{
+  "name": "APK Resource Inspector",
+  "description": "Android APK dosyalarının içindeki tüm kaynakları (resimler, XML'ler vb.) çıkaran, listeleyen ve Gemini AI ile analiz edip açıklayan tam kapsamlı analiz aracı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
